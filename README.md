@@ -6,38 +6,36 @@
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-latest%20release-ffd866?style=for-the-badge" alt="Download latest release"></a>
 </p>
 
-Una tontería vibecodeada porque quería ver **Heidi en alemán** con subtítulos medio decentes para practicar.
+A silly vibecoded thing, because I wanted to watch **Heidi in German** with half-decent subtitles to practise.
 
-*A silly vibecoded thing, because I wanted to watch Heidi in German with half-decent subtitles to practise.*
+![Heidi on YouTube with German subtitles on top and English below](docs/heidi.webp)
 
-![Subtítulos en alemán y español a la vez](store/1-two-languages-1280x800.png)
+## What it does
 
-## Qué hace
+- **Two languages at once** on YouTube, one above the other.
+- **Whole lines**, not word by word. Full sentences when the captions have punctuation (Heidi's auto-generated ones don't, oh well).
+- **Click a word**: the video pauses and a dictionary opens.
+- Works with creator and auto-generated subtitles. If the second language is missing, YouTube translates it.
+- English, Chinese, Hindi, Spanish, French, Arabic, Portuguese and German.
 
-- **Dos idiomas a la vez** en YouTube, uno encima del otro.
-- **Frases enteras**, no palabra a palabra (si los subtítulos traen puntuación; los automáticos de Heidi no la traen, qué le vamos a hacer).
-- **Clic en una palabra**: pausa el vídeo y abre el diccionario.
-- Vale con subtítulos del creador y automáticos. Si falta el segundo idioma, lo traduce YouTube.
-- Inglés, chino, hindi, español, francés, árabe, portugués y alemán.
+The **SUB** button in the player turns it on and off; the arrow next to it opens the settings.
+Shortcuts: `Alt+G` on/off, `Alt+E` show/hide the bottom language.
 
-El botón **SUB** del reproductor la enciende y la apaga; la flecha de al lado abre los ajustes.
-Atajos: `Alt+G` encender/apagar, `Alt+E` mostrar/ocultar el idioma de abajo.
+## Install
 
-## Instalar
+1. Download the ZIP from the [latest release](../../releases/latest) and unzip it into a folder you won't delete.
+2. Open `opera://extensions` or `chrome://extensions` and turn on developer mode.
+3. Click "Load unpacked" and choose that folder.
 
-1. Descarga el ZIP de la [última release](../../releases/latest) y descomprímelo en una carpeta que no vayas a borrar.
-2. Abre `opera://extensions` o `chrome://extensions` y activa el modo de desarrollador.
-3. Pulsa "Cargar descomprimida" y elige esa carpeta.
+Tested in Opera GX. Chrome and Edge should work too, but are untested.
 
-Probada en Opera GX. En Chrome y Edge debería ir igual, pero no está probada.
+## Limits
 
-## Límites
+- The video needs subtitles in the top language.
+- It doesn't work on Shorts.
+- It depends on how YouTube loads its subtitles, so it may break if they change that.
 
-- El vídeo necesita subtítulos en el idioma de arriba.
-- No funciona en Shorts.
-- Depende de cómo carga YouTube los subtítulos: si lo cambian, puede romperse.
-
-## Crear el ZIP
+## Build the ZIP
 
 ```
 python build.py
@@ -45,5 +43,4 @@ python build.py
 
 ---
 
-No tiene relación con YouTube ni con Google. [Privacidad](PRIVACY.md): no recoge nada.
-Captura: *Sintel*, © Blender Foundation, [durian.blender.org](https://durian.blender.org) (CC BY 3.0).
+Not affiliated with YouTube or Google. [Privacy](PRIVACY.md): it collects nothing.
